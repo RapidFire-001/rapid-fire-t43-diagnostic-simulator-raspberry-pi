@@ -1,2 +1,2 @@
-1e2f16fc88233389d072344a694cb9e1de7ef1d79f802b09805bf38f3c31a665  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Raspberry-Pi-arm64.zip
+e0aa8339f979ee513eba2ad001c51188172efe85b3c77d1056e882b1f31c6c0f  Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Raspberry-Pi-arm64.zip
 c8b2f3899feea9df0d6e4058edf2765014dd55642d372ac08e38dd8a254e8361  Rapid-Fire-T43-Raspberry-Pi-Owner-Guide.pdf

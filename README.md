@@ -5,6 +5,8 @@
 
 [Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
 
+The installer ZIP includes LICENSE.txt. After installation, the same file is in `/usr/share/doc/rapid-fire-t43/`. Use the [current release checksums](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator-raspberry-pi/releases/download/v1.0.0/SHA256SUMS.txt) for the refreshed installer ZIP.
+
 Monitor a T43 transmission, mark a shift and replay a drive on a Raspberry Pi touchscreen. Rapid Fire confirms USB diagnostics work with the OBDX Pro GT on its Raspberry Pi setup.
 
 ![Rapid Fire T43 dashboard showing a simulated drive with six channels and a replay marker](dashboard.png)
