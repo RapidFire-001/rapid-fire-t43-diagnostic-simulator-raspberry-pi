@@ -3,6 +3,8 @@
 
 [**Download the Raspberry Pi installer ZIP**](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator-raspberry-pi/releases/download/v1.0.0/Rapid-Fire-T43-Diagnostic-Simulator-1.0.0-Raspberry-Pi-arm64.zip) · [Owner guide (PDF)](Owner-Guide.pdf) · [SHA-256 checksums](SHA256SUMS.txt) · [Release notes](https://github.com/RapidFire-001/rapid-fire-t43-diagnostic-simulator-raspberry-pi/releases/tag/v1.0.0)
 
+[Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
+
 Monitor a T43 transmission, mark a shift and replay a drive on a Raspberry Pi touchscreen. Rapid Fire confirms USB diagnostics work with the OBDX Pro GT on its Raspberry Pi setup.
 
 ![Rapid Fire T43 dashboard showing a simulated drive with six channels and a replay marker](dashboard.png)
